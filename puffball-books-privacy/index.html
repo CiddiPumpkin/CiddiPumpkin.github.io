@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="light dark" />
+  <title>Puffball Books Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #FBF6EC;
+      --text: #3B2F2A;
+      --heading: #2E2420;
+      --link: #B5583E;
+      --line: #E8DFD0;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #1F1A17;
+        --text: #EDE4D8;
+        --heading: #ffffff;
+        --link: #F0A58C;
+        --line: #3A322C;
+      }
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Apple SD Gothic Neo", "Hiragino Sans", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+      padding: 20px;
+      max-width: 800px;
+      margin: auto;
+      background-color: var(--bg);
+      color: var(--text);
+      overflow-wrap: break-word;
+    }
+    h1, h2, h3 {
+      color: var(--heading);
+    }
+    a {
+      color: var(--link);
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    hr {
+      margin: 40px 0;
+      border: 0;
+      border-top: 1px solid var(--line);
+    }
+    [lang="ko"] p, [lang="ko"] li, [lang="ko"] h1, [lang="ko"] h2 {
+      word-break: keep-all;
+    }
+    /* Language selection sits at the top right, as on the Kepler page. */
+    .topbar {
+      display: flex;
+      justify-content: flex-end;
+      min-height: 44px;
+    }
+    .language-control {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      color: var(--text);
+    }
+    .language-control[hidden] { display: none; }
+    .language-control select {
+      min-height: 44px;
+      padding: 8px 2px;
+      border: 0;
+      border-radius: 0;
+      color: var(--text);
+      background: transparent;
+      font: inherit;
+      font-size: 14px;
+      cursor: pointer;
+    }
+    .language-control select:focus-visible {
+      outline: 2px solid var(--link);
+      outline-offset: 4px;
+    }
+    .visually-hidden {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+    article[hidden] { display: none; }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="language-control" hidden>
+      <label class="visually-hidden" for="language">Language</label>
+      <svg aria-hidden="true" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.2"><circle cx="10" cy="10" r="7.5"/><ellipse cx="10" cy="10" rx="3.2" ry="7.5"/><path d="M2.5 10h15"/></svg>
+      <select id="language" name="language">
+        <option value="ko" lang="ko">한국어</option>
+        <option value="en" lang="en">English</option>
+      </select>
+    </div>
+  </div>
+
+  <!-- English -->
+  <article lang="en" data-lang="en" data-title="Puffball Books Privacy Policy">
+  <h1>Privacy Policy</h1>
+  <p><strong>Effective Date:</strong> December 4, 2026<br />
+  <strong>App Name:</strong> Puffball Books (책뭉치)<br />
+  <strong>Developer:</strong> CiddiPumpkin</p>
+
+  <h2>1. 📌 Summary</h2>
+  <p>Puffball Books is a reading-log app. It does not require sign-up or an account. Your reading records stay on your device, with an optional manual backup to your own Apple iCloud account. The app does not use any book search API or external book database, and it does not send your books or photos to a developer-operated server (there is no developer server).</p>
+  <p>The app uses Google AdMob for advertising and Apple’s App Store for the optional Lifetime Pass purchase. If you email us, we receive the information you include in your message. These services and choices are explained below.</p>
+
+  <h2>2. 💾 Information Stored on Your Device</h2>
+  <p>The app stores the following on your device (using SwiftData). A small summary is also shared with the home-screen widget through an app group on the same device.</p>
+  <ul>
+    <li>Books you add: the title (the only required field) and, optionally, author, ISBN, publisher, publication date, page count, genre, and reading status.</li>
+    <li>Cover photos you take and hand-drawn cover choices.</li>
+    <li>Reading sessions (date, duration, start and end page) and notes.</li>
+    <li>Your rating, one-line introduction, and reflections.</li>
+    <li>Your weekly reading goal and your animal guest progress.</li>
+    <li>Settings, such as the background sound you chose.</li>
+  </ul>
+  <p>Your Lifetime Pass status is checked with Apple on your device.</p>
+
+  <h2>3. 📷 Camera and Text Recognition</h2>
+  <p>The app uses the camera only when you choose to photograph a book cover or a book’s copyright page. Text recognition (OCR) of the copyright page and cover cropping run entirely on your device using Apple’s Vision and VisionKit frameworks. The recognized text is shown for you to review and edit before anything is saved.</p>
+  <p>You can also choose an existing cover photo with the iOS photo picker. The app receives only the photo you pick and does not ask for access to your whole photo library. Photos are kept in the app’s storage on your device, not saved to your photo library. You can change the camera permission at any time in iOS Settings.</p>
+
+  <h2>4. ☁️ Optional Manual iCloud Backup</h2>
+  <p>When you choose <strong>Save to iCloud</strong> under <strong>iCloud backup</strong> in Settings and confirm, the app uploads a snapshot of your book records, reading sessions, cover photos, and weekly reading goal to the app’s private CloudKit database for your signed-in Apple account. The snapshot includes a save date and data format version. Each confirmed save replaces the previous snapshot; this is <strong>not automatic synchronization</strong>.</p>
+  <p>The app temporarily uses an app-scoped account identifier supplied by CloudKit only to check that the same Apple account is being used. It does not request your Apple account name or email address.</p>
+  <p>Choosing <strong>Restore from iCloud</strong> requires your confirmation and replaces the book records on the current device. Apple processes iCloud data under its <a href="https://www.apple.com/legal/privacy/">Privacy Policy</a>.</p>
+
+  <h2>5. 📊 Advertising and Google AdMob</h2>
+  <p>If you do not have the Lifetime Pass, the app shows a native ad row in some list screens (My Books, Records, and Me) through the Google Mobile Ads SDK. To serve and measure ads and to prevent fraud, Google may process:</p>
+  <ul>
+    <li>IP address, which may be used to estimate approximate location.</li>
+    <li>Device and app identifiers.</li>
+    <li>Interactions with ads.</li>
+    <li>Diagnostic and performance information.</li>
+  </ul>
+  <p>The app does not show the App Tracking Transparency prompt, so it does not access the advertising identifier (IDFA). In the European Economic Area, the United Kingdom, and Switzerland, the app asks for your consent with Google’s User Messaging Platform before showing ads. You can change your choice at any time with <strong>Ad privacy settings</strong> in Settings.</p>
+  <p>With the Lifetime Pass, the app stops requesting ads and does not start the ad SDK.</p>
+  <p>For more information, see <a href="https://policies.google.com/privacy">Google’s Privacy Policy</a>, <a href="https://policies.google.com/technologies/ads">Google’s advertising information</a>, and <a href="https://developers.google.com/admob/ios/privacy/data-disclosure">Google Mobile Ads SDK data disclosures</a>.</p>
+
+  <h2>6. 🛒 In-App Purchase (Lifetime Pass)</h2>
+  <p>The Lifetime Pass is an optional one-time purchase made through Apple’s App Store. It removes ads and unlocks all background sounds. Apple handles payment, and the app does not receive your payment card or billing information. The app checks the signed purchase record provided by Apple on your device, without a developer-operated server. You can use <strong>Restore Purchase</strong> to recover the purchase on another device signed in to the same Apple account. Apple’s handling of purchase information is covered by its <a href="https://www.apple.com/legal/privacy/">Privacy Policy</a>.</p>
+
+  <h2>7. 🔊 Background Sounds and App Rating</h2>
+  <p>The background sounds are bundled in the app (CC0 nature recordings). Playing them sends nothing over the network.</p>
+  <p><strong>Rate the app</strong> uses Apple’s in-app review prompt, which Apple handles.</p>
+
+  <h2>8. 📮 Email Support and Privacy Requests</h2>
+  <p>The <strong>Contact us</strong> option opens an email draft addressed to <a href="mailto:plander.cs@gmail.com">plander.cs@gmail.com</a>. The draft includes your device model, iOS version, and app version to help us investigate issues. You can review and edit the draft before sending it. Nothing is sent automatically.</p>
+  <p>If you send an email, we receive your email address, message, and any attachments you choose to include. We use this information to respond to your inquiry. Your email provider also processes the message under its own policies.</p>
+  <p>For privacy questions or requests to access, correct, or delete information, contact <a href="mailto:plander.cs@gmail.com">plander.cs@gmail.com</a>.</p>
+
+  <h2>9. 🗂️ Retention and Deletion</h2>
+  <p>Your data stays on your device while you use the app. You can delete individual books in the app. Deleting the app removes its local data; a device backup may restore it.</p>
+  <p>Deleting the app does not necessarily delete an iCloud snapshot. You can manage it in your Apple account and iCloud storage settings. The app has no separate in-app command to delete its CloudKit snapshot.</p>
+  <p>Support emails are kept as needed to respond to requests. Apple and Google determine retention and deletion of information they process under their own policies.</p>
+
+  <h2>10. 👶 Children</h2>
+  <p>Puffball Books is a general-audience reading-log app. It does not knowingly collect personal information from children, and it has no account or social features.</p>
+
+  <h2>11. 📝 Changes to This Policy</h2>
+  <p>We may revise this policy when app features or data practices change. We will update the date on this page and provide appropriate notice of material changes.</p>
+  <p><em>Last updated: December 4, 2026</em></p>
+  </article>
+
+  <!-- 한국어 -->
+  <article lang="ko" data-lang="ko" data-title="책뭉치 개인정보처리방침" hidden>
+  <h1>개인정보처리방침</h1>
+  <p><strong>시행일:</strong> 2026년 12월 4일<br />
+  <strong>앱 이름:</strong> 책뭉치 (Puffball Books)<br />
+  <strong>개발자:</strong> CiddiPumpkin</p>
+
+  <h2>1. 📌 요약</h2>
+  <p>책뭉치는 독서 기록 앱입니다. 회원가입이나 계정 없이 이용할 수 있습니다. 독서 기록은 기기에 저장되며, 원하는 경우 본인의 Apple iCloud 계정에 직접 백업할 수 있습니다. 앱은 도서 검색 API나 외부 도서 데이터베이스를 사용하지 않으며, 책 정보나 사진을 개발자가 운영하는 서버로 전송하지 않습니다(개발자 서버가 없습니다).</p>
+  <p>앱은 광고 제공에 Google AdMob을, 선택 사항인 평생 이용권 구매에 Apple App Store를 사용합니다. 이메일로 문의하시면 메일에 포함된 정보를 받게 됩니다. 각 서비스와 선택 사항은 아래에서 설명합니다.</p>
+
+  <h2>2. 💾 기기에 저장하는 정보</h2>
+  <p>앱은 다음 정보를 기기에 저장합니다(SwiftData 사용). 같은 기기의 홈 화면 위젯에는 앱 그룹을 통해 작은 요약 정보도 공유됩니다.</p>
+  <ul>
+    <li>직접 추가한 책: 제목(유일한 필수 항목), 그리고 선택 항목인 저자, ISBN, 출판사, 발행일, 쪽수, 장르, 읽기 상태</li>
+    <li>직접 촬영한 표지 사진과 손그림 표지 선택 내용</li>
+    <li>읽기 세션(날짜, 시간, 시작·끝 쪽)과 메모</li>
+    <li>내 평점, 한 줄 소개, 회고</li>
+    <li>주간 읽기 목표와 동물 손님 진행 상황</li>
+    <li>선택한 배경 소리 등 설정</li>
+  </ul>
+  <p>평생 이용권 상태는 기기에서 Apple을 통해 확인합니다.</p>
+
+  <h2>3. 📷 카메라와 텍스트 인식</h2>
+  <p>앱은 책 표지나 책의 판권면을 촬영하기로 선택한 경우에만 카메라를 사용합니다. 판권면의 텍스트 인식(OCR)과 표지 자르기는 Apple의 Vision과 VisionKit을 사용해 기기 안에서만 처리됩니다. 인식된 결과는 저장하기 전에 확인하고 수정할 수 있도록 먼저 보여 드립니다.</p>
+  <p>iOS 사진 선택 화면에서 이미 찍어 둔 표지 사진을 고를 수도 있습니다. 앱은 직접 고른 사진만 받으며, 사진 보관함 전체에 대한 접근 권한을 요청하지 않습니다. 사진은 사진 보관함에 저장하지 않고 기기의 앱 저장 공간에 보관합니다. 카메라 권한은 iOS 설정에서 언제든 변경할 수 있습니다.</p>
+
+  <h2>4. ☁️ 선택적 iCloud 수동 백업</h2>
+  <p>설정의 <strong>iCloud 백업</strong>에서 <strong>iCloud에 저장하기</strong>를 선택하고 확인하면, 책 기록, 읽기 세션, 표지 사진, 주간 읽기 목표의 스냅샷을 로그인한 Apple 계정의 앱 전용 CloudKit 비공개 데이터베이스에 업로드합니다. 스냅샷에는 저장 날짜와 데이터 형식 버전이 포함됩니다. 저장을 확인할 때마다 이전 스냅샷을 교체하며, <strong>자동 동기화는 하지 않습니다</strong>.</p>
+  <p>같은 Apple 계정인지 확인하는 용도로만 CloudKit이 제공하는 앱 범위의 계정 식별자를 일시적으로 사용합니다. Apple 계정의 이름이나 이메일 주소는 요청하지 않습니다.</p>
+  <p><strong>iCloud에서 가져오기</strong>는 확인이 필요하며, 현재 기기의 책 기록이 교체됩니다. Apple은 <a href="https://www.apple.com/legal/privacy/">Apple 개인정보처리방침</a>에 따라 iCloud 데이터를 처리합니다.</p>
+
+  <h2>5. 📊 광고와 Google AdMob</h2>
+  <p>평생 이용권이 없으면 앱은 Google Mobile Ads SDK를 통해 일부 목록 화면(내 책, 기록, 나)에 네이티브 광고 한 줄을 표시합니다. 광고 제공과 성과 측정, 부정 사용 방지를 위해 Google은 다음 정보를 처리할 수 있습니다.</p>
+  <ul>
+    <li>IP 주소(대략적인 위치 추정에 사용될 수 있음)</li>
+    <li>기기·앱 식별자</li>
+    <li>광고와의 상호작용 정보</li>
+    <li>진단·성능 정보</li>
+  </ul>
+  <p>앱은 앱 추적 투명성(ATT) 안내창을 표시하지 않으며, 광고 식별자(IDFA)에 접근하지 않습니다. 유럽 경제 지역(EEA), 영국, 스위스에서는 광고를 표시하기 전에 Google의 사용자 메시지 플랫폼(UMP)으로 동의를 받습니다. 설정의 <strong>광고 개인정보 설정</strong>에서 언제든 선택을 바꿀 수 있습니다.</p>
+  <p>평생 이용권을 구매하면 앱은 광고를 더 이상 요청하지 않으며 광고 SDK를 시작하지 않습니다.</p>
+  <p>자세한 내용은 <a href="https://policies.google.com/privacy">Google 개인정보처리방침</a>, <a href="https://policies.google.com/technologies/ads">Google 광고 정보 안내</a>, <a href="https://developers.google.com/admob/ios/privacy/data-disclosure">Google Mobile Ads SDK 데이터 공개</a>를 확인해 주세요.</p>
+
+  <h2>6. 🛒 인앱 구매(평생 이용권)</h2>
+  <p>평생 이용권은 Apple App Store를 통한 선택적 1회 구매입니다. 광고를 없애고 모든 배경 소리를 열어 줍니다. 결제는 Apple이 처리하며, 앱은 결제 카드나 청구 정보를 받지 않습니다. 앱은 개발자 서버 없이 Apple이 제공한 서명된 구매 기록을 기기에서 확인합니다. 같은 Apple 계정으로 로그인한 다른 기기에서는 <strong>구매 복원</strong>으로 구매를 다시 적용할 수 있습니다. Apple의 구매 정보 처리에는 <a href="https://www.apple.com/legal/privacy/">Apple 개인정보처리방침</a>이 적용됩니다.</p>
+
+  <h2>7. 🔊 배경 소리와 앱 평가</h2>
+  <p>배경 소리는 앱에 포함되어 있습니다(CC0 자연 녹음). 소리를 재생해도 네트워크로 전송되는 정보는 없습니다.</p>
+  <p><strong>앱 평가하기</strong>는 Apple의 앱 내 리뷰 요청 화면을 사용하며, 이 과정은 Apple이 처리합니다.</p>
+
+  <h2>8. 📮 이메일 문의와 개인정보 관련 요청</h2>
+  <p><strong>문의하기</strong>를 누르면 <a href="mailto:plander.cs@gmail.com">plander.cs@gmail.com</a>으로 보내는 이메일 초안이 열립니다. 문제 확인을 돕기 위해 초안에는 기기 모델, iOS 버전, 앱 버전이 포함됩니다. 보내기 전에 초안을 확인하고 수정할 수 있으며, 자동으로 전송되는 내용은 없습니다.</p>
+  <p>이메일을 보내시면 이메일 주소, 메시지, 직접 첨부한 파일을 받게 됩니다. 이 정보는 문의에 답변하는 데 사용합니다. 사용 중인 이메일 서비스도 자체 정책에 따라 메시지를 처리합니다.</p>
+  <p>개인정보에 관한 질문이나 열람·정정·삭제 요청은 <a href="mailto:plander.cs@gmail.com">plander.cs@gmail.com</a>으로 연락해 주세요.</p>
+
+  <h2>9. 🗂️ 보관과 삭제</h2>
+  <p>데이터는 앱을 사용하는 동안 기기에 남아 있습니다. 앱 안에서 책을 하나씩 삭제할 수 있습니다. 앱을 삭제하면 기기의 앱 데이터가 제거되며, 기기 백업으로 복원될 수 있습니다.</p>
+  <p>앱을 삭제해도 iCloud 스냅샷이 반드시 삭제되지는 않습니다. Apple 계정과 iCloud 저장 공간 설정에서 관리할 수 있습니다. 앱 안에는 CloudKit 스냅샷을 삭제하는 별도 기능이 없습니다.</p>
+  <p>문의 메일은 요청에 답변하는 데 필요한 기간 동안 보관합니다. Apple과 Google이 처리하는 정보의 보관과 삭제는 각 회사의 정책에 따릅니다.</p>
+
+  <h2>10. 👶 어린이</h2>
+  <p>책뭉치는 전 연령을 대상으로 한 독서 기록 앱입니다. 어린이의 개인정보를 알면서 수집하지 않으며, 계정이나 소셜 기능이 없습니다.</p>
+
+  <h2>11. 📝 방침 변경</h2>
+  <p>앱 기능이나 정보 처리 방식이 바뀌면 이 방침을 수정할 수 있습니다. 수정 시 이 페이지의 날짜를 갱신하고, 중요한 변경은 적절한 방법으로 알려 드립니다.</p>
+  <p><em>최종 수정: 2026년 12월 4일</em></p>
+  </article>
+
+  <hr />
+
+  <script>
+    // Language order: ?lang= (the app passes its own language) → saved choice → browser language → English.
+    (() => {
+      'use strict';
+      const supported = ['ko', 'en'];
+      const storageKey = 'puffball-books-privacy.language';
+      const select = document.getElementById('language');
+      const control = document.querySelector('.language-control');
+      const articles = document.querySelectorAll('article[data-lang]');
+      const pick = value => {
+        const code = String(value || '').toLowerCase().split(/[-_]/)[0];
+        return supported.includes(code) ? code : null;
+      };
+
+      function apply(language) {
+        articles.forEach(article => { article.hidden = article.dataset.lang !== language; });
+        const active = document.querySelector(`article[data-lang="${language}"]`);
+        document.documentElement.lang = language;
+        if (active) document.title = active.dataset.title;
+        select.value = language;
+      }
+
+      let preferred = pick(new URLSearchParams(location.search).get('lang'));
+      if (!preferred) {
+        try { preferred = pick(localStorage.getItem(storageKey)); } catch (_) { /* Storage may be unavailable. */ }
+      }
+      if (!preferred) preferred = pick((navigator.languages && navigator.languages[0]) || navigator.language) || 'en';
+      apply(preferred);
+      select.addEventListener('change', () => {
+        apply(select.value);
+        try { localStorage.setItem(storageKey, select.value); } catch (_) { /* Switching still works for this visit. */ }
+      });
+      control.hidden = false;
+    })();
+  </script>
+</body>
+</html>
