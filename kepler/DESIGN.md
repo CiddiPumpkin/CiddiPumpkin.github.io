@@ -21,12 +21,14 @@ These are references for principles, not copied templates or assets:
 
 - Kepler / 케플러 is the studio identity provided by the owner.
 - Plander: iOS and Android released (`com.ciddipumpkin.plander` on Google Play).
-- Sudoku: Cosmos: Android released (`com.ciddipumpkin.sudokucosmos` on Google Play); iOS coming soon.
-- Nonogram: Cosmos: both iOS and Android coming soon.
+- Sudoku: Cosmos: iOS and Android released (App Store `id6818187355`, `com.ciddipumpkin.sudokucosmos` on Google Play).
+- Nonogram: Cosmos: iOS and Android released (App Store `id6830502329`, `com.ciddipumpkin.nonogramcosmos` on Google Play).
+- 책뭉치 / Puffball Books: iOS and Android awaiting release (2026-12-04). Shown as a Plander-style feature under "NEXT IN OUR ORBIT" with a pending label and no store buttons; add real store links at launch. Privacy policy: `/puffball-books-privacy/`.
 - Do not convert upcoming labels into store buttons until the owner confirms release and provides URLs.
 - Support: `plander.cs@gmail.com`, verified in Plander's contact implementation.
 - Plander privacy policy: copied without content changes from `Plander/Resources/HTML/plander_privacy_policy.html`. Owner should review policy applicability when app behavior changes.
-- Sudoku privacy policy points to the existing `/sudoku-cosmos-privacy/` page. Nonogram privacy policy will be linked when available; no fabricated policy.
+- Sudoku, Nonogram and Puffball Books privacy policies point to the existing `/sudoku-cosmos-privacy/`, `/nonogram-cosmos-privacy/` and `/puffball-books-privacy/` pages.
+- Puffball Books icon: `ios/PuffballBooks/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png` in the puffball-books repo, reduced to 384 × 384. Screenshot: the real iOS library screen with demo books (`design/store/raw/<ko|en>/allGuests.png`), reduced to 460 × 1000; the English page swaps to the English capture through `data-i18n-src`.
 - Plander screenshot: `marketing/app-store-v5/screenshots/01-calendar.png`, reduced to 1000 pixels tall for web. Real iOS UI with demonstration events, captured for marketing; it is not a new interface mockup. Source capture records disclose skipped ads/permissions for capture.
 - Icon: `Plander/Resources/Images.xcassets/AppIcon.appiconset/1024.png`, reduced to 160 pixels.
 - Cosmos icons: the current `AppIcon.png` from each app’s `Resources/Assets.xcassets/AppIcon.appiconset`, as listed in `Contents.json`, reduced to 384 × 384 pixels for web. They appear at 144 × 144 with rounded corners and slight opposing rotations. The original muted backgrounds and orbital lines remain; these icons do not imply that the apps have launched.

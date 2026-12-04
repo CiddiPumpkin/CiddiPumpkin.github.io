@@ -8,8 +8,8 @@
     "en": "Kepler — A little space for everyday life."
   },
   "description": {
-    "ko": "Kepler는 일상에 작은 여유를 만드는 독립 앱 스튜디오입니다. Plander, Sudoku: Cosmos와 출시 예정인 Nonogram: Cosmos를 만나보세요.",
-    "en": "Kepler is an independent app studio making a little space for everyday life. Discover Plander, Sudoku: Cosmos, and the upcoming Nonogram: Cosmos."
+    "ko": "Kepler는 일상에 작은 여유를 만드는 독립 앱 스튜디오입니다. Plander, Sudoku: Cosmos, Nonogram: Cosmos와 출시를 앞둔 책뭉치를 만나보세요.",
+    "en": "Kepler is an independent app studio making a little space for everyday life. Discover Plander, Sudoku: Cosmos, Nonogram: Cosmos, and the upcoming Puffball Books."
   },
   "ogDescription": {
     "ko": "일상을 정리하고, 생각에 잠시 여유를. Plander와 Cosmos 시리즈를 만드는 독립 앱 스튜디오.",
@@ -63,14 +63,6 @@
     "ko": "Google Play에서 다운로드",
     "en": "Get it on Google Play"
   },
-  "androidReleased": {
-    "ko": "<i></i>Android 출시",
-    "en": "<i></i>Available on Android"
-  },
-  "iosComing": {
-    "ko": "iOS 버전은 준비 중입니다.",
-    "en": "Coming to iOS."
-  },
   "privacy": {
     "ko": "개인정보처리방침 <span aria-hidden=\"true\">↗</span>",
     "en": "Privacy policy <span aria-hidden=\"true\">↗</span>"
@@ -79,33 +71,65 @@
     "ko": "Plander의 실제 iOS 화면. 월간 캘린더에 색상별 일정이 표시되고 아래에 선택한 날의 일정 목록이 이어집니다.",
     "en": "Plander on iOS: a monthly calendar with color-coded events and a list of plans for the selected day below."
   },
+  "cosmosNext": {
+    "ko": "숫자와 칸 사이, 작은 몰입.",
+    "en": "A little focus, between numbers and squares."
+  },
   "next": {
-    "ko": "다음으로 만날, 작은 몰입.",
-    "en": "A little focus, coming next."
+    "ko": "곧 문을 여는, 작은 서재.",
+    "en": "A little library, opening soon."
+  },
+  "awaiting": {
+    "ko": "iOS · Android 출시 대기 중",
+    "en": "Awaiting release on iOS & Android"
+  },
+  "puffballIcon": {
+    "ko": "책뭉치 앱 아이콘",
+    "en": "Puffball Books app icon"
+  },
+  "puffballName": {
+    "ko": "책뭉치",
+    "en": "Puffball Books"
+  },
+  "puffballHeadline": {
+    "ko": "다 읽은 책이 쌓이면,<br>손님이 찾아와요.",
+    "en": "Finish a book,<br>and a guest drops by."
+  },
+  "puffballDescription": {
+    "ko": "읽은 책을 기록하면 작은 서재가 채워지고,<br class=\"desktop-break\"> 털뭉치 동물 손님들이 하나씩 놀러 와요.",
+    "en": "Log your reading to fill a little library,<br class=\"desktop-break\"> and fluffy animal guests come to visit one by one."
+  },
+  "puffballNote": {
+    "ko": "스토어 링크는 출시와 함께 열립니다.",
+    "en": "Store links will open at launch."
+  },
+  "puffballScreenshot": {
+    "ko": "책뭉치의 실제 iOS 화면. 책장과 창가가 있는 작은 서재에 부엉이 서재지기와 털뭉치 동물 손님들이 앉아 책을 읽고, 아래에 지금 읽는 책 카드가 있습니다.",
+    "en": "Puffball Books on iOS: a little library with bookshelves and a window, where the owl librarian and fluffy animal guests sit and read, above a card for the book you're reading."
+  },
+  "puffballScreenshotSrc": {
+    "ko": "assets/puffball-books-library.png",
+    "en": "assets/puffball-books-library-en.png"
+  },
+  "puffballCaption": {
+    "ko": "책뭉치 · iOS",
+    "en": "Puffball Books · iOS"
   },
   "sudoku": {
-    "ko": "숫자 사이에서 찾는 잠깐의 몰입.<br>이제 Android에서 만나보세요.",
-    "en": "Find a moment of focus between the numbers.<br>Now available on Android."
-  },
-  "coming": {
-    "ko": "iOS · Android 출시 예정",
-    "en": "Coming to iOS & Android"
+    "ko": "숫자 사이에서 찾는 잠깐의 몰입.<br>이제 iOS와 Android에서 만나보세요.",
+    "en": "Find a moment of focus between the numbers.<br>Now available on iOS & Android."
   },
   "nonogram": {
-    "ko": "한 칸씩 채워가는 발견의 즐거움.<br>새로운 노노그램 경험을 준비하고 있습니다.",
-    "en": "The joy of discovery, one square at a time.<br>A new Nonogram experience is on its way."
-  },
-  "futurePrivacy": {
-    "ko": "개인정보처리방침은 출시 시 공개됩니다.",
-    "en": "Privacy policy will be available at launch."
+    "ko": "한 칸씩 채워가는 발견의 즐거움.<br>이제 iOS와 Android에서 만나보세요.",
+    "en": "The joy of discovery, one square at a time.<br>Now available on iOS & Android."
   },
   "studioTitle": {
     "ko": "일상의 작은 순간을<br>조금 더 좋게.",
     "en": "Making everyday moments<br>a little better."
   },
   "studioDescription": {
-    "ko": "잘 정돈된 하루, 퍼즐 하나에 집중하는 시간.<br>케플러는 익숙한 순간을 더 편안하고 즐겁게 만드는<br class=\"desktop-break\"> 독립 앱 스튜디오입니다.",
-    "en": "A well-planned day. A quiet moment with a puzzle.<br>Kepler is an independent app studio making familiar moments<br class=\"desktop-break\"> a little more comfortable and enjoyable."
+    "ko": "잘 정돈된 하루, 퍼즐 하나에 집중하는 시간, 책 한 권의 여유.<br>케플러는 익숙한 순간을 더 편안하고 즐겁게 만드는<br class=\"desktop-break\"> 독립 앱 스튜디오입니다.",
+    "en": "A well-planned day. A quiet moment with a puzzle or a book.<br>Kepler is an independent app studio making familiar moments<br class=\"desktop-break\"> a little more comfortable and enjoyable."
   },
   "contactTitle": {
     "ko": "더 나은 앱은,<br>당신의 이야기에서.",
@@ -140,7 +164,7 @@
       const entry = copy[element.dataset.i18n];
       if (entry) element.innerHTML = entry[locale];
     });
-    ['content', 'aria-label', 'alt'].forEach(attribute => {
+    ['content', 'aria-label', 'alt', 'src'].forEach(attribute => {
       document.querySelectorAll(`[data-i18n-${attribute}]`).forEach(element => {
         const entry = copy[element.getAttribute(`data-i18n-${attribute}`)];
         if (entry) element.setAttribute(attribute, entry[locale]);
