@@ -8,12 +8,12 @@
     "en": "Kepler — A little space for everyday life."
   },
   "description": {
-    "ko": "Kepler는 일상에 작은 여유를 만드는 독립 앱 스튜디오입니다. Plander, Sudoku: Cosmos, Nonogram: Cosmos와 출시를 앞둔 책뭉치를 만나보세요.",
-    "en": "Kepler is an independent app studio making a little space for everyday life. Discover Plander, Sudoku: Cosmos, Nonogram: Cosmos, and the upcoming Puffball Books."
+    "ko": "Kepler는 일상에 작은 여유를 만드는 독립 앱 스튜디오입니다. Plander, Sudoku: Cosmos, Nonogram: Cosmos, 책뭉치를 만나보세요.",
+    "en": "Kepler is an independent app studio making a little space for everyday life. Discover Plander, Sudoku: Cosmos, Nonogram: Cosmos, and Puffball Books."
   },
   "ogDescription": {
-    "ko": "일상을 정리하고, 생각에 잠시 여유를. Plander와 Cosmos 시리즈를 만드는 독립 앱 스튜디오.",
-    "en": "Organize your day. Give your mind a little room. The independent studio behind Plander and the Cosmos series."
+    "ko": "일상을 정리하고, 생각에 잠시 여유를. Plander, Cosmos 시리즈, 책뭉치를 만드는 독립 앱 스튜디오.",
+    "en": "Organize your day. Give your mind a little room. The independent studio behind Plander, the Cosmos series and Puffball Books."
   },
   "skip": {
     "ko": "본문으로 이동",
@@ -75,13 +75,9 @@
     "ko": "숫자와 칸 사이, 작은 몰입.",
     "en": "A little focus, between numbers and squares."
   },
-  "next": {
-    "ko": "곧 문을 여는, 작은 서재.",
-    "en": "A little library, opening soon."
-  },
-  "awaiting": {
-    "ko": "iOS · Android 출시 대기 중",
-    "en": "Awaiting release on iOS & Android"
+  "libraryOpen": {
+    "ko": "이제 문을 연, 작은 서재.",
+    "en": "A little library, now open."
   },
   "puffballIcon": {
     "ko": "책뭉치 앱 아이콘",
@@ -98,10 +94,6 @@
   "puffballDescription": {
     "ko": "읽은 책을 기록하면 작은 서재가 채워지고,<br class=\"desktop-break\"> 털뭉치 동물 손님들이 하나씩 놀러 와요.",
     "en": "Log your reading to fill a little library,<br class=\"desktop-break\"> and fluffy animal guests come to visit one by one."
-  },
-  "puffballNote": {
-    "ko": "스토어 링크는 출시와 함께 열립니다.",
-    "en": "Store links will open at launch."
   },
   "puffballScreenshot": {
     "ko": "책뭉치의 실제 iOS 화면. 책장과 창가가 있는 작은 서재에 부엉이 서재지기와 털뭉치 동물 손님들이 앉아 책을 읽고, 아래에 지금 읽는 책 카드가 있습니다.",

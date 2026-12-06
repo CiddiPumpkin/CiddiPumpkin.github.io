@@ -23,7 +23,7 @@ These are references for principles, not copied templates or assets:
 - Plander: iOS and Android released (`com.ciddipumpkin.plander` on Google Play).
 - Sudoku: Cosmos: iOS and Android released (App Store `id6818187355`, `com.ciddipumpkin.sudokucosmos` on Google Play).
 - Nonogram: Cosmos: iOS and Android released (App Store `id6830502329`, `com.ciddipumpkin.nonogramcosmos` on Google Play).
-- 책뭉치 / Puffball Books: iOS and Android awaiting release (2026-12-04). Shown as a Plander-style feature under "NEXT IN OUR ORBIT" with a pending label and no store buttons; add real store links at launch. Privacy policy: `/puffball-books-privacy/`.
+- 책뭉치 / Puffball Books: iOS and Android released (2026-12-06; App Store `id6842797666`, `com.ciddipumpkin.puffballbooks` on Google Play). Shown as a Plander-style feature under "A LITTLE LIBRARY" with store buttons. Privacy policy: `/puffball-books-privacy/`.
 - Do not convert upcoming labels into store buttons until the owner confirms release and provides URLs.
 - Support: `plander.cs@gmail.com`, verified in Plander's contact implementation.
 - Plander privacy policy: copied without content changes from `Plander/Resources/HTML/plander_privacy_policy.html`. Owner should review policy applicability when app behavior changes.

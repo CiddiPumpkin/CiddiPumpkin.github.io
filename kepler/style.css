@@ -87,6 +87,6 @@ html[lang="en"] .text-link { gap: 14px; }
   html[lang="en"] .studio h2 { font-size: 25px; }
 }
 
-/* 책뭉치: Plander와 같은 틀에 따뜻한 종이색·버터빛 무대 (출시 대기 중) */
-.puffball{background:#eee8dc}.puffball .plander-visual{background:#efe2c6}.puffball .visual-orbit{border-color:#dbc9a4}.puffball .visual-orbit:after{background:#e4d1a9}.puffball .visual-label{color:#857256}.puffball .visual-caption{color:#7a684c}.puffball .phone{transform:rotate(-6deg)}.puffball .app-topline .pending{margin-top:0}.puffball .small-note{margin-top:24px;font-size:11px}
+/* 책뭉치: Plander와 같은 틀에 따뜻한 종이색·버터빛 무대 (iOS·Android 출시, 2026-12-06) */
+.puffball{background:#eee8dc}.puffball .plander-visual{background:#efe2c6}.puffball .visual-orbit{border-color:#dbc9a4}.puffball .visual-orbit:after{background:#e4d1a9}.puffball .visual-label{color:#857256}.puffball .visual-caption{color:#7a684c}.puffball .phone{transform:rotate(-6deg)}
 @media(max-width:760px){.puffball .phone{transform:rotate(-5deg)}.puffball .app-topline{flex-wrap:wrap}.puffball .visual-caption{display:none}}
