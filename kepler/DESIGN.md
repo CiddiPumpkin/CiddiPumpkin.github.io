@@ -24,6 +24,7 @@ These are references for principles, not copied templates or assets:
 - Sudoku: Cosmos: iOS and Android released (App Store `id6818187355`, `com.ciddipumpkin.sudokucosmos` on Google Play).
 - Nonogram: Cosmos: iOS and Android released (App Store `id6830502329`, `com.ciddipumpkin.nonogramcosmos` on Google Play).
 - 책뭉치 / Puffball Books: iOS and Android released (2026-12-06; App Store `id6842797666`, `com.ciddipumpkin.puffballbooks` on Google Play). Shown as a Plander-style feature under "A LITTLE LIBRARY" with store buttons. Privacy policy: `/puffball-books-privacy/`.
+- Mahjong: Cosmos: iOS and Android submitted for review (2026-12-13). Third card in THE COSMOS SERIES grid (04) with a "출시 대기 중 / Coming soon" label and no store buttons; Google Play package `com.ciddipumpkin.mahjongcosmos`, App Store ID not yet known. Privacy policy: `/mahjong-cosmos-privacy/`. Icon: `ios/MahjongCosmos/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png` in the mahjong-cosmos repo, reduced to 384 × 384. The Cosmos grid shows three columns above 760px.
 - Do not convert upcoming labels into store buttons until the owner confirms release and provides URLs.
 - Support: `plander.cs@gmail.com`, verified in Plander's contact implementation.
 - Plander privacy policy: copied without content changes from `Plander/Resources/HTML/plander_privacy_policy.html`. Owner should review policy applicability when app behavior changes.

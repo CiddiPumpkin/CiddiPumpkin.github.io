@@ -8,8 +8,8 @@
     "en": "Kepler — A little space for everyday life."
   },
   "description": {
-    "ko": "Kepler는 일상에 작은 여유를 만드는 독립 앱 스튜디오입니다. Plander, Sudoku: Cosmos, Nonogram: Cosmos, 책뭉치를 만나보세요.",
-    "en": "Kepler is an independent app studio making a little space for everyday life. Discover Plander, Sudoku: Cosmos, Nonogram: Cosmos, and Puffball Books."
+    "ko": "Kepler는 일상에 작은 여유를 만드는 독립 앱 스튜디오입니다. Plander, Sudoku: Cosmos, Nonogram: Cosmos, Mahjong: Cosmos, 책뭉치를 만나보세요.",
+    "en": "Kepler is an independent app studio making a little space for everyday life. Discover Plander, Sudoku: Cosmos, Nonogram: Cosmos, Mahjong: Cosmos, and Puffball Books."
   },
   "ogDescription": {
     "ko": "일상을 정리하고, 생각에 잠시 여유를. Plander, Cosmos 시리즈, 책뭉치를 만드는 독립 앱 스튜디오.",
@@ -72,8 +72,8 @@
     "en": "Plander on iOS: a monthly calendar with color-coded events and a list of plans for the selected day below."
   },
   "cosmosNext": {
-    "ko": "숫자와 칸 사이, 작은 몰입.",
-    "en": "A little focus, between numbers and squares."
+    "ko": "숫자와 칸, 마작패 사이의 작은 몰입.",
+    "en": "A little focus, between numbers, squares and tiles."
   },
   "libraryOpen": {
     "ko": "이제 문을 연, 작은 서재.",
@@ -114,6 +114,14 @@
   "nonogram": {
     "ko": "한 칸씩 채워가는 발견의 즐거움.<br>이제 iOS와 Android에서 만나보세요.",
     "en": "The joy of discovery, one square at a time.<br>Now available on iOS & Android."
+  },
+  "mahjong": {
+    "ko": "패를 짝지으며 떠나는 조용한 우주 여행.<br>곧 iOS와 Android에서 만나요.",
+    "en": "A quiet voyage through the stars, one matched pair at a time.<br>Coming soon to iOS & Android."
+  },
+  "awaiting": {
+    "ko": "iOS · Android 출시 대기 중",
+    "en": "Coming soon to iOS & Android"
   },
   "studioTitle": {
     "ko": "일상의 작은 순간을<br>조금 더 좋게.",
